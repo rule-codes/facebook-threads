@@ -6,7 +6,7 @@ import IETF_RFC_9110
 
 extension Facebook.Threads {
     /// The Threads API for one Threads app, over an HTTP client. It keeps nothing between calls.
-    @frozen
+    // UNFROZEN: a client that gains settings, such as the API version, as the Threads API grows.
     public struct Client: Sendable {
         public let client: HTTP.Client
         public let credential: Credential

@@ -1,6 +1,6 @@
 extension Facebook.Threads.Client {
     /// An answer outside 2xx: its status, and Threads' error code, subcode and message when it gave them.
-    @frozen
+    // UNFROZEN: Threads' error answer has more fields (type, trace id) that a caller may come to need.
     public struct Refusal: Sendable, Hashable {
         public let status: Int
         public let code: Int?
